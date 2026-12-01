@@ -17,7 +17,7 @@ A simple YouTube-inspired frontend clone built using **HTML and CSS**.
 
 ## 🚀 Deployement
 
-<a href="https://trisha-developer.github.io/YouTube-Clone/">Click Here!</a>
+<a href="https://dev-by-trisha.github.io/YouTube-Clone/">Click Here!</a>
 
 ## 📂 Project
 
